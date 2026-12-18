@@ -1,0 +1,14 @@
+[project]
+name = "scan-recto-verso"
+version = "0.1.0"
+description = "Réunit un scan des recto et un scan des verso en un seul PDF"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "pypdf>=7.4.1",
+]
+
+[dependency-groups]
+dev = [
+    "pyinstaller>=6.22.3",
+]

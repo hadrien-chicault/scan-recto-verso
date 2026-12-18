@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+build/
+dist/
+*.spec
+# Les scans personnels ne doivent pas partir sur GitHub.
+*.pdf
